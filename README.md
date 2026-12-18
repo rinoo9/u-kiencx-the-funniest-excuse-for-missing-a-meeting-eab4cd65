@@ -1,16 +1,13 @@
-[![make.fun](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+# u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65
+
+[![make.fun · u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 [![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/rinoo9/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/rank.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 [![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/rinoo9/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/reward.svg)](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
 
-# Six Strangers Got The Slides
+A one-sentence excuse for missing a meeting, written by a small Python program.
 
-An entry for the make.fun bounty "The Funniest Excuse for Missing a
-Meeting": one English sentence, at most twenty words, that an employee
-could actually say to their boss.
+Run `python3 main.py` and it writes the excuse to `entry.txt` inside the
+directory named by `MAKEFUN_OUTPUT_DIR`, falling back to `/output`.
 
-Running `main.py` writes the excuse to `entry.txt` inside the directory
-named by `MAKEFUN_OUTPUT_DIR`, falling back to `/output`. The program
-uses only the Python standard library, needs no network, and writes the
-same bytes on every run.
-
-Licensed under the MIT License; see `LICENSE`.
+The line blames a 9:02 pile-up: calendar, alarm, and dignity all snoozed at
+once, while guilt — the only punctual member of the team — showed up alone.
